@@ -1,0 +1,127 @@
+{
+  "menu": [
+    {
+      "id": "m1",
+      "name": "Shreeji Special Paneer Tikka",
+      "category": "food",
+      "price": 12.99,
+      "description": "Fresh cottage cheese cubes marinated in special tandoori spices and grilled with bell peppers.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m2",
+      "name": "Dal Makhani",
+      "category": "food",
+      "price": 10.99,
+      "description": "Slow-cooked black lentils in creamy tomato gravy topped with fresh churned butter.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m3",
+      "name": "Butter Naan",
+      "category": "food",
+      "price": 2.49,
+      "description": "Soft, pillowy leavened flatbread freshly baked in tandoor and brushed with butter.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m4",
+      "name": "Veg Club Sandwich",
+      "category": "food",
+      "price": 6.99,
+      "description": "Double-decker toasted sandwich with crisp garden greens, cheddar slice, and eggless mayo.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m5",
+      "name": "Crispy French Fries",
+      "category": "food",
+      "price": 4.49,
+      "description": "Golden premium potato fries seasoned with sea salt, served with spicy dip.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m6",
+      "name": "Masala Chai",
+      "category": "beverage",
+      "price": 1.99,
+      "description": "Traditional Indian tea brewed with fresh ginger, crushed cardamom, and sweet milk.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m7",
+      "name": "Mango Lassi",
+      "category": "beverage",
+      "price": 3.49,
+      "description": "Rich yogurt smoothie blended with ripe sweet Alphonso mangoes and cardamom hint.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m8",
+      "name": "Cold Coffee with Vanilla Ice-Cream",
+      "category": "beverage",
+      "price": 4.99,
+      "description": "Blended espresso shot with chilled milk, topped with a premium scoop of vanilla bean cream.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m9",
+      "name": "Fresh Towels Set",
+      "category": "amenity",
+      "price": 0.0,
+      "description": "Two complementary extra-large, ultra-plush organic cotton bath towels delivered to your room.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m10",
+      "name": "Luxury Grooming Dental Kit",
+      "category": "amenity",
+      "price": 0.0,
+      "description": "Complementary charcoal toothbrush, mint gel toothpaste, grooming comb, razor, and shaving cream.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m11",
+      "name": "Complementary Spring Water",
+      "category": "amenity",
+      "price": 0.0,
+      "description": "Two sealed 1-Liter bottles of natural high-altitude spring mineral water.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1608889175123-8ec330b86f84?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "m12",
+      "name": "Comfort Pillow & Duvet Set",
+      "category": "amenity",
+      "price": 0.0,
+      "description": "One additional ergonomic down-feather pillow and a lightweight microfiber clean duvet.",
+      "available": true,
+      "imageUrl": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=500&auto=format&fit=crop&q=60"
+    }
+  ],
+  "orders": [],
+  "inventory": [
+    { "id": "i1", "name": "Paneer (Cottage Cheese)", "stock": 15, "unit": "kg", "minStock": 5 },
+    { "id": "i2", "name": "Urad Dal (Black Lentils)", "stock": 30, "unit": "kg", "minStock": 10 },
+    { "id": "i3", "name": "Refined Wheat Flour (Maida)", "stock": 50, "unit": "kg", "minStock": 15 },
+    { "id": "i4", "name": "Fresh Bath Towels", "stock": 80, "unit": "pcs", "minStock": 20 },
+    { "id": "i5", "name": "Charcoal Toothbrush Kit", "stock": 120, "unit": "pcs", "minStock": 30 },
+    { "id": "i6", "name": "Complementary Water Bottles", "stock": 240, "unit": "bottles", "minStock": 50 },
+    { "id": "i7", "name": "Premium Coffee Beans", "stock": 8, "unit": "kg", "minStock": 2 },
+    { "id": "i8", "name": "Mango Pulp Cans", "stock": 18, "unit": "pcs", "minStock": 5 }
+  ],
+  "config": {
+    "totalTables": 20,
+    "prefix": "Table"
+  }
+}

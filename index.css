@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  /* Custom smooth scrolling and scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(156, 163, 175, 0.3);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(156, 163, 175, 0.5);
+  }
+}
+
+/* Print Stylesheet for Table/Room QR Cards */
+@media print {
+  /* Hide standard page elements */
+  body * {
+    visibility: hidden;
+  }
+  
+  /* Make only the print container and its descendants visible */
+  #qr-print-container,
+  #qr-print-container * {
+    visibility: visible;
+  }
+  
+  /* Position the print container at the absolute top-left of the page */
+  #qr-print-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white;
+    color: black;
+  }
+
+  /* Force page breaks for clean grid card layouts */
+  .qr-print-card {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border: 2px dashed #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white !important;
+    color-scheme: light !important;
+  }
+}
+

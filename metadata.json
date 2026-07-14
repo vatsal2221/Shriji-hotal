@@ -1,0 +1,6 @@
+{
+  "name": "Shreeji Hotel",
+  "description": "Professional guest room service, amenities request, and restaurant dining portal with QR table tracking, real-time owner synchronization, and administrative dashboards.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
